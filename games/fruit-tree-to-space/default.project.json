@@ -1,0 +1,26 @@
+{
+  "name": "Fruit Tree to Space",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "SkyTree": {
+        "$className": "Folder",
+        "Shared": {
+          "$path": "src/shared"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}

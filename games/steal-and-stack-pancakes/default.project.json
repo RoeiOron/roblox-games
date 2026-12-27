@@ -1,0 +1,52 @@
+{
+  "name": "Steal and Stack Pancakes",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": { "$path": "src/shared" },
+      "Remotes": {
+        "$className": "Folder",
+        "Bump": { "$className": "RemoteEvent" },
+        "BuyPass": { "$className": "RemoteEvent" },
+        "DropResult": { "$className": "RemoteEvent" },
+        "Grab": { "$className": "RemoteEvent" },
+        "Lock": { "$className": "RemoteEvent" },
+        "Notify": { "$className": "RemoteEvent" },
+        "Sfx": { "$className": "RemoteEvent" },
+        "BuyGear": { "$className": "RemoteFunction" },
+        "BuyUpgrade": { "$className": "RemoteFunction" },
+        "Feedback": { "$className": "RemoteFunction" },
+        "GetIndex": { "$className": "RemoteFunction" },
+        "Rebirth": { "$className": "RemoteFunction" }
+      },
+      "PanMesh": {
+        "$className": "MeshPart",
+        "$properties": {
+          "Anchored": false,
+          "CanCollide": false,
+          "CanQuery": false,
+          "CanTouch": false,
+          "Massless": true,
+          "Size": [0.34, 3.245, 2.107],
+          "InitialSize": [16.7109, 151.7739, 103.6045],
+          "MeshId": "rbxassetid://441572308",
+          "TextureID": "rbxassetid://441572332"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Server": { "$path": "src/server" }
+    },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": true }
+    },
+    "Lighting": {
+      "$properties": { "LightingStyle": "Soft", "GeographicLatitude": 0 }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": { "$path": "src/client" }
+      }
+    }
+  }
+}
